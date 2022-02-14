@@ -1,2 +1,0 @@
-- Receive Updates
-- - Receive Updates by Polling
