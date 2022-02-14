@@ -1,7 +1,7 @@
 There's a built-in middleware for handling commands from user of your bots.
 
 ```typescript
-import Botocrat from "@botocrat/core"
+import Botocrat, {Commands} from "@botocrat/core"
 
 new Botocrat()
   .use(Commands({
