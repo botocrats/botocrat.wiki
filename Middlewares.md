@@ -1,4 +1,4 @@
-Botocrat has `chain of responsibility` pattern like express. Middlewares extends modularity of your bot software and reduce complexity and can be specified via `.use(MIDDLEWARE)` method.
+Botocrat has `chain of responsibility` pattern similar to express. Middlewares extends modularity of your bot software and reduce complexity and can be specified via `.use(MIDDLEWARE)` method.
 
 One and only built-in middleware is [Commands](Handling-Commands). It catches command calls(like "/start") and routes to function.
 
