@@ -32,3 +32,4 @@ Contents
 - * [[Receiving Updates by Polling]]
 - * [[Receiving Updates by Webhook]]
 - [[Message Context]]
+- * [[Response Context Decorators]]
