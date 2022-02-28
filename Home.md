@@ -33,3 +33,4 @@ Contents
 - * [[Receiving Updates by Webhook]]
 - [[Message Context]]
 - * [[Response Context Decorators]]
+- * [[State Manager]]
