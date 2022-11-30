@@ -2,6 +2,7 @@
 
 The library calls .getUpdates every x miliseconds and passes updates to the bot handler(_the bot variable below_)
 
+
 However, polling is not suggested in production because it increases use of resources and creates latency. Read [[Receiving Updates by Webhook]] instead.
 
 ```typescript
